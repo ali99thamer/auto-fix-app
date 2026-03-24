@@ -16,9 +16,6 @@ migrate.working_copy
 *.iws
 .idea/
 
-# The Python Extension uses this to store its settings
-.python-version
-
 # Visual Studio Code related
 .vscode/
 .history/
@@ -39,7 +36,6 @@ migrate.working_copy
 build/
 
 # Android related
-**/android/app/src/main/res/drawable-*/launcher_icon.png
 **/android/local.properties
 **/android/key.properties
 **/android/app/*.keystore
@@ -70,10 +66,14 @@ build/
 **/ios/*.xcuserdata
 **/ios/Podfile.lock
 **/ios/Frameworks/
-**/ios/DerivedData/
 
 # Coverage
 coverage/
 
-# Sentry
-.sentry-wizard
+# Sentry & Large Binaries
+# إضافة هذه السطور ضرورية لحل مشكلتك الحالية
+sentry-wizard
+.sentry-wizard*
+bin/
+obj/
+symbolized_errors.txt
