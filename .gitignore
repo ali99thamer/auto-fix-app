@@ -1,0 +1,79 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate.working_copy
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The Python Extension uses this to store its settings
+.python-version
+
+# Visual Studio Code related
+.vscode/
+.history/
+.factorypath
+.project
+.settings/
+.springBeans
+.classpath
+
+# Flutter/Dart related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+
+# Android related
+**/android/app/src/main/res/drawable-*/launcher_icon.png
+**/android/local.properties
+**/android/key.properties
+**/android/app/*.keystore
+**/android/app/*.jks
+**/android/app/*.pub
+**/android/app/*.gpg
+**/android/app/*.xml
+*.keystore
+*.jks
+
+# iOS related
+**/ios/Pods/
+**/ios/.generated/
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GeneratedPluginRegistrant.[mh]
+**/ios/Runner/config/
+**/ios/DerivedData/
+**/ios/*.lock
+**/ios/*.mode1v3
+**/ios/*.mode2v3
+**/ios/*.perspectivev3
+**/ios/*.pbxuser
+**/ios/*.xcworkspace
+**/ios/*.xcuserdata
+**/ios/Podfile.lock
+**/ios/Frameworks/
+**/ios/DerivedData/
+
+# Coverage
+coverage/
+
+# Sentry
+.sentry-wizard
